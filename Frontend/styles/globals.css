@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Poppins:wght@300;400;600;700&display=swap');
+
+:root{ --primary:#0B84C6; --accent:#F4A21C; --cream:#F6FBFF; }
+html, body, #__next { height: 100%; }
+body { font-family: 'Poppins', sans-serif; background: var(--cream); color: #0a2236; }
+
+@keyframes gradientShift{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+
+.btn { @apply inline-flex items-center justify-center px-5 py-3 rounded-2xl font-semibold transition-transform duration-150; }
+.btn-primary { background: linear-gradient(90deg, var(--primary), var(--accent)); background-size:200% 100%; color:white; box-shadow: 0 10px 24px rgba(11,132,198,0.22); animation: gradientShift 6s ease infinite; }
+.btn-primary:hover { transform: translateY(-1px) scale(1.01); }
+.btn-ghost { @apply border-2 text-primary bg-white; border-color: var(--accent); }
+.card { @apply bg-white rounded-2xl shadow-card; }
+.lead { font-family: 'Merriweather', serif; }
+input, select, textarea { @apply border rounded-xl p-3 w-full; }
+label { @apply text-sm font-medium text-zinc-700; }
+.preview { @apply mt-3 inline-flex items-center gap-3 bg-white border rounded-2xl p-3; }
